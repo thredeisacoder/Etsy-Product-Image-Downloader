@@ -1,25 +1,31 @@
 # Etsy Product Image Downloader
 
-Extension Chrome (Manifest V3) de:
+A Chrome Extension (Manifest V3) that helps you quickly collect assets from Etsy listing pages.
 
-- Tu dong lay toan bo anh tren trang san pham Etsy (`/listing/...`)
-- Hien thi preview tat ca anh trong popup
-- Download all anh vao 1 thu muc rieng theo ten san pham
+## Features
 
-## Cai dat
+- Automatically collects all product images from Etsy listing URLs (`/listing/...`)
+- Shows image previews directly in the popup
+- Downloads all images as a single ZIP file named after the product title
+- Extracts the product description and lets you copy it with one click
 
-1. Mo Chrome va vao `chrome://extensions/`
-2. Bat `Developer mode`
-3. Chon `Load unpacked`
-4. Chon thu muc nay (`etsy extension`)
+## Installation
 
-## Cach dung
+1. Open Chrome and go to `chrome://extensions/`
+2. Enable `Developer mode`
+3. Click `Load unpacked`
+4. Select this folder (`etsy extension`)
 
-1. Mo 1 trang san pham Etsy, vi du: `https://www.etsy.com/listing/...`
-2. Bam icon extension
-3. Popup se hien tat ca anh tim duoc
-4. Bam `Download all` de tai hang loat
+## Usage
 
-Anh se duoc tai vao thu muc:
+1. Open an Etsy product page, for example: `https://www.etsy.com/listing/...`
+2. Click the extension icon to open the popup
+3. Wait for the extension to scan and list all detected images
+4. Click `Download ZIP` to save all images in one archive
+5. (Optional) Click `Copy Description` to copy the listing description
 
-`Downloads/<ten-san-pham>/01.jpg`, `02.jpg`, ...
+## Output
+
+The extension saves a ZIP file to your default Downloads folder:
+
+`Downloads/<product-title>.zip`
