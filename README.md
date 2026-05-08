@@ -14,7 +14,7 @@ A Chrome Extension (Manifest V3) that helps you quickly collect assets from Etsy
 1. Open Chrome and go to `chrome://extensions/`
 2. Enable `Developer mode`
 3. Click `Load unpacked`
-4. Select this folder (`etsy extension`)
+4. Select this folder.
 
 ## Usage
 
